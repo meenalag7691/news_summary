@@ -173,5 +173,5 @@ Minor project 2026/
 ---
 
 ## 🎓 Academic Credit & Viva Notes
-Developed by **Aditya** as a **College Minor Project (2026)**.
+Developed by **Meenal and Aditya** as a **College Minor Project (2026)**.
 For viva questions, model explanations, and conceptual defenses, refer to [VIVA_GUIDE.md](file:///d:/Minor%20project%202026/VIVA_GUIDE.md).
